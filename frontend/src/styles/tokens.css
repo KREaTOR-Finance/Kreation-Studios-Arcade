@@ -1,0 +1,82 @@
+:root{
+  --bg-midnight:#0B1020;
+  --primary-blue:#3B82F6;
+  --primary-purple:#8B5CF6;
+  --accent-teal:#22D3EE;
+  --state-win:#22C55E;
+  --state-loss:#EF4444;
+  --state-warn:#F59E0B;
+
+  --radius-sm:10px;
+  --radius-md:14px;
+  --radius-lg:18px;
+
+  --shadow-card:0 12px 40px rgba(0,0,0,0.55);
+  --glow-blue:0 0 16px rgba(59,130,246,0.45);
+  --glow-purple:0 0 18px rgba(139,92,246,0.45);
+  --glow-win:0 0 18px rgba(34,197,94,0.55);
+  --glow-loss:0 0 18px rgba(239,68,68,0.45);
+
+  --font-ui: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  --font-display: "Space Grotesk", Inter, system-ui, sans-serif;
+
+  --dur-fast:120ms;
+  --dur-base:180ms;
+  --dur-slow:260ms;
+  --dur-interstitial:1800ms;
+  --ease-out:cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Animation Keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 16px rgba(59,130,246,0.45);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 28px rgba(139,92,246,0.6);
+    transform: scale(1.02);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideOut {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes progressBar {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
